@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flask Input Form</title>
+</head>
+<body>
+    <h1>Enter something</h1>
+    <form method="post" action="/">
+        <input type="text" name="user_input" placeholder="Type here" required />
+        <button type="submit">Submit</button>
+    </form>
+
+    {% if submitted is not none %}
+    <h2>Submitted value:</h2>
+    <p>{{ submitted }}</p>
+    {% endif %}
+
+    <hr />
+    <h3>API (for Postman)</h3>
+    <p>POST JSON to <code>/api/data</code> and you'll get it echoed back.</p>
+</body>
+</html>
